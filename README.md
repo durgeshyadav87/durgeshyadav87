@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Durgesh Kumar Yadav
+# 👋 Hi, I'm Durgesh Kumar
 
 ### Senior Full-Stack Software Engineer | Web, Mobile & Business Applications
 
@@ -50,7 +50,7 @@ Experience across:
 
 ### IT Executive — Hotel Industry
 
-`2011 – 2013`
+`September 2012 – August 2013`
 
 Started my professional IT career supporting IT infrastructure, systems, users, hardware/software and day-to-day technical operations.
 
