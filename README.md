@@ -130,9 +130,9 @@ I enjoy solving **real-world business problems** through software, with a focus 
 
 # 🎓 Education
 
-**Bachelor of Engineering — Computer Science**
-The Institution of Electronics and Telecommunication Engineers (IETE), New Delhi
-`2009`
+**AMIETE – Computer Science & Engineering (B.E./B.Tech-equivalent engineering qualification for applicable recognition purposes)**
+The Institution of Electronics and Telecommunication Engineers (IETE), New Delhi, India
+Four Years Graduateship | Section A & B Passed | June 2009
 
 ---
 
