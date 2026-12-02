@@ -60,7 +60,7 @@ Started my professional IT career supporting IT infrastructure, systems, users, 
 
 ### Frontend & Mobile
 
-`React` `React Native` `JavaScript` `jQuery` `HTML5` `CSS3` Tailwind CSS `Bootstrap` `Uikit` 
+`React` `React Native` `JavaScript` `jQuery` `HTML5` `CSS` `Bootstrap` `Uikit` `Tailwind CSS`  
 
 ### Backend
 
@@ -76,9 +76,9 @@ Started my professional IT career supporting IT infrastructure, systems, users, 
 
 ### Integrations
 
- `Stripe` `PayPal` `Authorize.net` `banorte` `Conekta`
+ `Stripe` `PayPal` `Authorize.net` `Banorte` `Conekta`
  `Google OAuth` `Facebook Auth`
- `DocuSign` `Copyscape`  `Trustap API` `equifax Kount & DIT` ﻿`Usps` `REST APIs` `Webhooks`  
+ `DocuSign` `Copyscape`  `Trustap API` `Equifax Kount & DIT, USPS`  `REST APIs` `Webhooks`  
 
 ---
 
